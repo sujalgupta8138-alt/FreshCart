@@ -1,0 +1,144 @@
+{
+  "theme": "Light",
+  "archetype": "Archetype 1: Organic & Earthy",
+  "colors": {
+    "primary": "#16A34A",
+    "primary_hover": "#15803D",
+    "background": "#F8FAFC",
+    "surface": "#FFFFFF",
+    "surface_secondary": "#F1F5F9",
+    "text_primary": "#0F172A",
+    "text_secondary": "#64748B",
+    "border": "#E2E8F0",
+    "error": "#EF4444",
+    "success": "#22C55E",
+    "warning": "#F59E0B"
+  },
+  "typography": {
+    "font_families": {
+      "heading": "Outfit, sans-serif",
+      "body": "Manrope, sans-serif"
+    },
+    "scale": {
+      "h1": "text-3xl font-bold tracking-tight",
+      "h2": "text-2xl font-bold tracking-tight",
+      "h3": "text-xl font-bold",
+      "h4": "text-lg font-semibold",
+      "body": "text-base font-medium",
+      "small": "text-sm font-medium",
+      "tiny": "text-xs font-semibold tracking-wider uppercase"
+    }
+  },
+  "spacing_and_layout": {
+    "screen_padding": "p-4 md:p-6",
+    "card_padding": "p-4",
+    "gap_small": "gap-2",
+    "gap_medium": "gap-4",
+    "gap_large": "gap-6",
+    "border_radius": {
+      "small": "rounded-lg",
+      "medium": "rounded-xl",
+      "large": "rounded-2xl",
+      "sheet": "rounded-t-3xl"
+    },
+    "shadows": {
+      "subtle": "shadow-sm",
+      "ambient": "shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+      "float": "shadow-[0_20px_40px_rgb(0,0,0,0.08)]"
+    }
+  },
+  "components": {
+    "bottom_navigation": {
+      "style": "fixed bottom-0 w-full bg-white/90 backdrop-blur-xl border-t border-slate-200 pb-safe pt-2 px-6 flex justify-between items-center z-50",
+      "icon_active": "text-green-600",
+      "icon_inactive": "text-slate-400"
+    },
+    "product_card": {
+      "style": "bg-white rounded-2xl p-3 border border-slate-100 shadow-sm flex flex-col gap-2 relative",
+      "image_container": "w-full aspect-square bg-slate-50 rounded-xl overflow-hidden relative",
+      "title": "text-sm font-bold text-slate-900 line-clamp-2 leading-tight",
+      "price": "text-sm font-bold text-slate-900",
+      "add_button": "absolute -bottom-3 left-1/2 -translate-x-1/2 bg-white border border-green-600 text-green-600 px-6 py-1.5 rounded-lg text-sm font-bold shadow-sm active:scale-95 transition-transform",
+      "stepper": "absolute -bottom-3 left-1/2 -translate-x-1/2 bg-green-600 text-white h-8 rounded-lg flex items-center justify-between px-2 w-20 shadow-sm"
+    },
+    "search_bar": {
+      "style": "bg-white rounded-xl h-12 flex items-center px-4 border border-slate-200 shadow-sm",
+      "input": "flex-1 bg-transparent border-none focus:outline-none text-slate-900 placeholder:text-slate-400",
+      "mic_button": "text-green-600 p-1"
+    },
+    "category_chip": {
+      "active": "px-4 py-2 bg-green-600 text-white rounded-xl text-sm font-bold whitespace-nowrap",
+      "inactive": "px-4 py-2 bg-white border border-slate-200 text-slate-600 rounded-xl text-sm font-bold whitespace-nowrap"
+    },
+    "header": {
+      "style": "bg-white px-4 py-3 flex items-center justify-between sticky top-0 z-40"
+    }
+  },
+  "media": {
+    "categories": [
+      {
+        "name": "Cold Drinks",
+        "image_url": "https://images.pexels.com/photos/27798034/pexels-photo-27798034.jpeg",
+        "items": [
+          {"name": "Coca-Cola 750ml", "price": "40", "image": "https://images.pexels.com/photos/27798034/pexels-photo-27798034.jpeg"},
+          {"name": "Thumbs-up 1L", "price": "50", "image": "https://images.pexels.com/photos/20838776/pexels-photo-20838776.jpeg"},
+          {"name": "Sprite 2L", "price": "90", "image": "https://images.pexels.com/photos/27798034/pexels-photo-27798034.jpeg"}
+        ]
+      },
+      {
+        "name": "Haldiram's Namkeen",
+        "image_url": "https://images.pexels.com/photos/17480807/pexels-photo-17480807.jpeg",
+        "items": [
+          {"name": "Aloo Bhujia 400g", "price": "95", "image": "https://images.pexels.com/photos/17480807/pexels-photo-17480807.jpeg"},
+          {"name": "Navratan Mix 200g", "price": "50", "image": "https://images.pexels.com/photos/27643179/pexels-photo-27643179.jpeg"}
+        ]
+      },
+      {
+        "name": "Hair Oils",
+        "image_url": "https://images.pexels.com/photos/17721574/pexels-photo-17721574.jpeg",
+        "items": [
+          {"name": "Parachute Coconut Oil 500ml", "price": "199", "image": "https://images.pexels.com/photos/17721574/pexels-photo-17721574.jpeg"},
+          {"name": "Dabur Amla 250ml", "price": "110", "image": "https://images.unsplash.com/photo-1590518563786-901882bf6f82"}
+        ]
+      },
+      {
+        "name": "Chocolates",
+        "image_url": "https://images.unsplash.com/photo-1623660053975-cf75a8be0908",
+        "items": [
+          {"name": "Dairy Milk Silk", "price": "80", "image": "https://images.unsplash.com/photo-1623660053975-cf75a8be0908"},
+          {"name": "KitKat Share Pack", "price": "50", "image": "https://images.unsplash.com/photo-1621939514649-280e2ee25f60"}
+        ]
+      },
+      {
+        "name": "Toothpastes",
+        "image_url": "https://images.pexels.com/photos/7622566/pexels-photo-7622566.jpeg",
+        "items": [
+          {"name": "Colgate MaxFresh 150g", "price": "92", "image": "https://images.pexels.com/photos/7622566/pexels-photo-7622566.jpeg"},
+          {"name": "Sensodyne Repair", "price": "150", "image": "https://images.pexels.com/photos/25025468/pexels-photo-25025468.jpeg"}
+        ]
+      }
+    ],
+    "hero_banners": [
+      {
+        "image_url": "https://images.pexels.com/photos/27643179/pexels-photo-27643179.jpeg",
+        "title": "Fresh Snacks Delivered in 10 Mins"
+      }
+    ],
+    "avatars": {
+      "user_profile": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=150&q=80"
+    }
+  },
+  "icons_library": "lucide-react",
+  "animations": {
+    "hover": "transition-all duration-200 ease-in-out",
+    "active": "active:scale-95",
+    "page_transition": "animate-in fade-in slide-in-from-bottom-4 duration-300"
+  },
+  "instructions_to_main_agent": [
+    "Ensure pure white (#FFFFFF) is used for cards on a slightly off-white background (#F8FAFC) to create depth without borders.",
+    "The 'ADD' button must overlap the bottom edge of the product image. When a user clicks ADD, it should smoothly transition to a [- 1 +] stepper component.",
+    "In the delivery address screen, use a map placeholder or a solid gray block with a location pin to represent 'current location' fetching.",
+    "Implement the categories in a horizontally scrollable chip list. Ensure the active chip uses the primary green color.",
+    "Use data-testid attributes on all interactive elements (buttons, inputs, category chips, bottom nav icons)."
+  ]
+}

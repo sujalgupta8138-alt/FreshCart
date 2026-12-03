@@ -1,0 +1,16 @@
+{
+  "name": "freshcart-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix frontend start",
+    "android": "npm --prefix frontend run android",
+    "ios": "npm --prefix frontend run ios",
+    "web": "npm --prefix frontend run web",
+    "build:apk": "npm --prefix frontend run build:apk",
+    "build:android": "npm --prefix frontend run build:android",
+    "build:ios": "npm --prefix frontend run build:ios",
+    "eas:login": "npm --prefix frontend run eas:login",
+    "eas:whoami": "npm --prefix frontend run eas:whoami"
+  }
+}
